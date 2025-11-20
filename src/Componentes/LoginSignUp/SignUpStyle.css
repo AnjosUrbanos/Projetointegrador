@@ -1,0 +1,126 @@
+/* SignUpStyle.css */
+
+.cadastro-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+.cadastro-form-wrapper {
+  background-color: #ffffff; 
+  padding: 30px 40px;
+  width: 100%;
+  max-width: 600px;
+  
+  /* Novo design flutuante */
+  border-radius: 8px; /* Arredondado */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  border: none;
+}
+
+.cadastro-form-wrapper h1 {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #4A3F3B; 
+  margin-bottom: 30px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 8px;
+  color: #4A3F3B; 
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #EAEAEA;
+  background-color: #FBF9F7; 
+  border-radius: 6px; /* Arredondado */
+  box-sizing: border-box; 
+  font-size: 1rem;
+}
+
+.form-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px; 
+}
+
+.form-row .form-group {
+  width: 100%;
+}
+
+.checkbox-group {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+.checkbox-group input[type="checkbox"] {
+  margin-top: 4px;
+  margin-right: 12px;
+  flex-shrink: 0; 
+}
+
+.checkbox-group label {
+  font-size: 0.9rem;
+  color: #666;
+  line-height: 1.5;
+}
+
+.cadastro-button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 6px; /* Arredondado */
+  background-color: #C69C8D; /* Cor Terracota */
+  color: white;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-top: 10px;
+}
+
+.cadastro-button:hover {
+  background-color: #B88E80; 
+}
+
+.back-link {
+  display: block; 
+  text-align: left; 
+  margin-bottom: 25px; 
+  text-decoration: none;
+  color: #C69C8D; 
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+/* ... (Todo o seu CSS anterior) ... */
+
+/* ADICIONE ISTO NO FINAL */
+.form-error-message {
+  color: #c62828; /* Vermelho escuro */
+  background-color: #ffebee; /* Vermelho claro */
+  border: 1px solid #c62828;
+  border-radius: 6px;
+  padding: 10px;
+  text-align: center;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
